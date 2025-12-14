@@ -1,5 +1,5 @@
 Welcome to the firefly_reports wiki!
 
-* [Manual][Manual]
+* [Manual](Manual)
 * [Requirements](Requirements)
 * [Tech Specs](Tech-Specs)
